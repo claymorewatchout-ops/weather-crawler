@@ -82,8 +82,9 @@ Date,Day,Weather,Min Temp (°C),Max Temp (°C),Humidity (%),Avg Temp (°C)
 20261122,Sunday,Mainly cloudy. One or two light rain patches later.,19 C,22 C,60 - 90,20.5
 20261123,Monday,Cloudy with one or two rain patches.,21 C,24 C,70 - 90,22.5
 20261124,Tuesday,Cloudy with a few rain patches. Rain will be more frequent at first. Becoming cool progressively.,18 C,23 C,70 - 95,20.5
-20261125,Wednesday,Mainly cloudy with one or two rain patches. Cool in the morning and at night.,16 C,20 C,65 - 90,18.0
-20261126,Thursday,Mainly cloudy. Cool with one or two light rain patches in the morning. Sunny intervals in the afternoon.,16 C,21 C,65 - 90,18.5
-20261127,Friday,Sunny periods.,19 C,25 C,60 - 85,22.0
-20261128,Saturday,Fine and dry.,19 C,26 C,40 - 70,22.5
-20261129,Sunday,Dry with sunny periods.,19 C,24 C,45 - 75,21.5
+20261125,Wednesday,Mainly cloudy. Cool with one or two light rain patches in the morning and at night. Bright periods during the day.,17 C,21 C,65 - 90,19.0
+20261126,Thursday,Mainly cloudy. Cool with one or two light rain patches in the morning. Sunny intervals in the afternoon.,17 C,22 C,65 - 90,19.5
+20261127,Friday,Sunny periods.,20 C,25 C,60 - 85,22.5
+20261128,Saturday,Fine and dry.,20 C,26 C,40 - 70,23.0
+20261129,Sunday,Mainly fine and dry.,19 C,24 C,45 - 75,21.5
+20261130,Monday,Sunny periods.,19 C,23 C,60 - 85,21.0
