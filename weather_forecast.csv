@@ -91,8 +91,9 @@ Date,Day,Weather,Min Temp (°C),Max Temp (°C),Humidity (%),Avg Temp (°C)
 20261201,Tuesday,Mainly fine. Cloudy periods in the morning and at night.,22 C,25 C,60 - 85,23.5
 20261202,Wednesday,Mainly cloudy. Warm with sunny periods during the day.,22 C,26 C,65 - 85,24.0
 20261203,Thursday,Cloudy periods in the morning and at night. Mainly fine and hot during the day.,23 C,28 C,55 - 90,25.5
-20261204,Friday,Mainly cloudy. Sunny intervals during the day. One or two light rain patches later.,23 C,26 C,75 - 95,24.5
-20261205,Saturday,Mainly cloudy with one or two rain patches. Bright periods during the day. Coastal mist at night.,23 C,26 C,80 - 95,24.5
-20261206,Sunday,Mainly cloudy. Coastal mist in the morning and at night. Hot with sunny periods during the day.,25 C,28 C,80 - 95,26.5
-20261207,Monday,Mainly cloudy with one or two rain patches. Visibility relatively low in some areas in the morning and at night. Hot with sunny periods during the day.,25 C,28 C,80 - 95,26.5
-20261208,Tuesday,Mainly cloudy with a few rain patches. Visibility relatively low in some areas in the morning.,24 C,27 C,80 - 95,25.5
+20261204,Friday,Mainly cloudy. Bright periods during the day. One or two light rain patches in the morning and at night.,23 C,25 C,65 - 90,24.0
+20261205,Saturday,Mainly cloudy. One or two rain patches at first. Sunny intervals in the afternoon. Coastal mist at night.,24 C,27 C,80 - 95,25.5
+20261206,Sunday,Sunny periods. Coastal mist in the morning. Hot during the day.,24 C,28 C,75 - 95,26.0
+20261207,Monday,Sunny intervals and one or two showers. Visibility relatively low in some areas in the morning and at night. Hot during the day.,25 C,28 C,80 - 95,26.5
+20261208,Tuesday,Mainly cloudy with a few showers. Visibility relatively low in some areas in the morning. Hot with sunny intervals during the day.,24 C,28 C,80 - 95,26.0
+20261209,Wednesday,Mainly cloudy with a few rain patches. Visibility relatively low in some areas at first.,22 C,26 C,75 - 95,24.0
