@@ -97,8 +97,9 @@ Date,Day,Weather,Min Temp (°C),Max Temp (°C),Humidity (%),Avg Temp (°C)
 20261207,Monday,Sunny intervals and one or two showers. Visibility relatively low in some areas in the morning and at night. Hot during the day.,25 C,28 C,80 - 95,26.5
 20261208,Tuesday,Mainly cloudy with a few showers. Visibility relatively low in some areas in the morning and at night. Bright periods during the day.,25 C,27 C,80 - 95,26.0
 20261209,Wednesday,Cloudy with a few showers and relatively low visibility. Showers will increase gradually and will be heavy at times with chance of thunderstorms during the day. Becoming appreciably cooler later.,20 C,26 C,80 - 95,23.0
-20261210,Thursday,Becoming appreciably cooler. Cloudy with a few rain patches. Rain will be more frequent later.,16 C,21 C,80 - 95,18.5
-20261211,Friday,It will be cool. Cloudy with a few rain patches. Rain will be more frequent at first.,16 C,19 C,80 - 95,17.5
+20261210,Thursday,Becoming appreciably cooler. Mainly cloudy with a few rain patches. Rain will be more frequent at night.,17 C,21 C,75 - 95,19.0
+20261211,Friday,It will be cool. Cloudy with rain. Rain will be heavier in some areas.,16 C,19 C,80 - 95,17.5
 20261212,Saturday,Mainly cloudy with a few rain patches. Slightly cooler in the morning.,18 C,22 C,70 - 90,20.0
 20261213,Sunday,Mainly cloudy with one or two rain patches. Bright periods in the afternoon. Temperatures will fall at night.,20 C,24 C,70 - 90,22.0
-20261214,Monday,Sunny intervals. One or two rain patches at first. Cool in the morning and at night.,17 C,22 C,65 - 90,19.5
+20261214,Monday,Sunny intervals. Cool in the morning and at night.,17 C,22 C,65 - 85,19.5
+20261215,Tuesday,Mainly cloudy with one or two light rain patches. Cool in the morning and at night.,17 C,20 C,70 - 85,18.5
