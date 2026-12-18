@@ -107,7 +107,8 @@ Date,Day,Weather,Min Temp (°C),Max Temp (°C),Humidity (%),Avg Temp (°C)
 20261217,Thursday,Mainly cloudy with one or two rain patches. Cool in the morning.,17 C,20 C,70 - 95,18.5
 20261218,Friday,Mainly cloudy with a few rain patches.,19 C,22 C,80 - 95,20.5
 20261219,Saturday,Cloudy with a few rain patches. Temperatures will fall appreciably and rain will become frequent during the day.,13 C,20 C,75 - 95,16.5
-20261220,Sunday,Cold in the morning and at night. Cloudy periods and one or two rain patches at first. Mainly fine and dry during the day.,11 C,16 C,55 - 85,13.5
-20261221,Monday,Mainly cloudy. Cold in the morning. Dry with sunny periods during the day.,10 C,15 C,50 - 80,12.5
+20261220,Sunday,Cold in the morning and at night. Cloudy periods and one or two rain patches at first. Mainly fine and dry during the day.,11 C,15 C,55 - 85,13.0
+20261221,Monday,Mainly fine. Cold in the morning. Dry during the day. Becoming cloudy at night.,10 C,15 C,50 - 80,12.5
 20261222,Tuesday,Mainly cloudy. Bright periods during the day. Rather cool in the morning.,13 C,18 C,60 - 85,15.5
-20261223,Wednesday,Mainly cloudy. Sunny intervals during the day. Cool in the morning.,17 C,21 C,70 - 85,19.0
+20261223,Wednesday,Mainly cloudy. Sunny intervals during the day.,17 C,21 C,65 - 85,19.0
+20261224,Thursday,Sunny periods.,18 C,22 C,60 - 80,20.0
