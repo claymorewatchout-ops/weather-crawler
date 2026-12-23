@@ -111,8 +111,9 @@ Date,Day,Weather,Min Temp (°C),Max Temp (°C),Humidity (%),Avg Temp (°C)
 20261221,Monday,Cold in the morning. Mainly fine and dry.,9 C,15 C,50 - 70,12.0
 20261222,Tuesday,Mainly cloudy. Sunny intervals during the day.,13 C,19 C,60 - 80,16.0
 20261223,Wednesday,Mainly cloudy. Sunny periods during the day.,18 C,22 C,65 - 85,20.0
-20261224,Thursday,Mainly cloudy. Sunny periods during the day.,19 C,23 C,65 - 85,21.0
-20261225,Friday,Mainly cloudy with bright periods. One or two light rain patches in the morning and at night. Temperatures will fall appreciably later.,14 C,21 C,60 - 85,17.5
-20261226,Saturday,Cold in the morning and at night. One or two light rain patches at first. Becoming fine and dry.,12 C,16 C,45 - 65,14.0
-20261227,Sunday,Cold in the morning. Fine. Very dry during the day.,10 C,16 C,35 - 60,13.0
-20261228,Monday,Mainly cloudy. Rather cool in the morning. Dry with sunny intervals during the day.,13 C,18 C,55 - 75,15.5
+20261224,Thursday,Mainly fine. Cloudy periods in the morning and at night.,19 C,23 C,65 - 85,21.0
+20261225,Friday,Mainly cloudy with bright periods. One or two light rain patches in the morning. Temperatures will fall appreciably later.,14 C,21 C,60 - 85,17.5
+20261226,Saturday,Cold in the morning and at night. One or two light rain patches at first. Becoming fine and dry.,12 C,16 C,40 - 65,14.0
+20261227,Sunday,Cold in the morning. Fine. Very dry during the day.,10 C,16 C,35 - 55,13.0
+20261228,Monday,Fine and rather cool at first. Dry during the day. Becoming cloudy later.,13 C,18 C,55 - 75,15.5
+20261229,Tuesday,Mainly cloudy. One or two light rain patches in the morning and at night. Bright periods during the day.,17 C,21 C,65 - 85,19.0
