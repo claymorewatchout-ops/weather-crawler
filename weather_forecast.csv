@@ -113,8 +113,9 @@ Date,Day,Weather,Min Temp (°C),Max Temp (°C),Humidity (%),Avg Temp (°C)
 20261223,Wednesday,Mainly cloudy. Sunny periods during the day.,18 C,22 C,65 - 85,20.0
 20261224,Thursday,Mainly fine. Cloudy periods in the morning and at night.,19 C,23 C,65 - 85,21.0
 20261225,Friday,Sunny intervals. One or two light rain patches in the morning. Temperatures will fall appreciably later.,14 C,21 C,60 - 85,17.5
-20261226,Saturday,Cold in the morning and at night. Cloudy at first. Becoming fine and dry.,12 C,15 C,40 - 60,13.5
-20261227,Sunday,Cold in the morning. Fine. Very dry during the day.,9 C,15 C,35 - 55,12.0
-20261228,Monday,Fine and cold at first. Dry during the day. Becoming cloudy later.,12 C,17 C,55 - 75,14.5
-20261229,Tuesday,Mainly cloudy. One or two light rain patches in the morning and at night. Bright periods during the day.,16 C,21 C,65 - 85,18.5
-20261230,Wednesday,Mainly cloudy. One or two light rain patches in the morning and at night. Bright periods during the day.,19 C,22 C,65 - 85,20.5
+20261226,Saturday,Cold in the morning and at night. Cloudy at first. Becoming fine and dry.,11 C,15 C,40 - 60,13.0
+20261227,Sunday,Cold in the morning. Fine. Very dry during the day.,9 C,15 C,30 - 55,12.0
+20261228,Monday,Fine and cold at first. Dry during the day. Becoming cloudy later.,12 C,17 C,50 - 75,14.5
+20261229,Tuesday,Mainly cloudy. One or two light rain patches in the morning and at night. Bright periods during the day.,16 C,21 C,60 - 85,18.5
+20261230,Wednesday,Mainly cloudy. One or two light rain patches in the morning and at night. Sunny intervals during the day.,19 C,22 C,65 - 85,20.5
+20261231,Thursday,Sunny intervals. One or two light rain patches at first. Warm during the day. Temperatures will fall at night.,18 C,23 C,65 - 90,20.5
